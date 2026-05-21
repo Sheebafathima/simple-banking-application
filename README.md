@@ -1,12 +1,10 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+<img width="1200" height="475" alt="GHBanner" src="https://www.google.com/imgres?q=simple%20banking%20system&imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FMmv_oSSdypk%2Fhqdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DMmv_oSSdypk&docid=sV3-WHf7fvNHDM&tbnid=SP4M7suy5k5o7M&vet=12ahUKEwizxfj-hMqUAxWpV3ADHT73AqIQnPAOegQIIxAB..i&w=480&h=360&hcb=2&ved=2ahUKEwizxfj-hMqUAxWpV3ADHT73AqIQnPAOegQIIxAB"/>
 </div>
 
-# Run and deploy your AI Studio app
+# Run and deploy your app
 
 This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/0e8b4c5c-4ada-4a53-96ff-fb6a1c1a9663
 
 ## Run Locally
 
