@@ -1,0 +1,6 @@
+{
+  "name": "Simple Banking Application",
+  "description": "An interactive Java Simple Banking simulator with an OOP code viewer and an elegant visual dashboard for account management, deposits, withdrawals, and transaction history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
