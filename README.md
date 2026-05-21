@@ -1,18 +1,180 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://www.google.com/imgres?q=simple%20banking%20system&imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FMmv_oSSdypk%2Fhqdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DMmv_oSSdypk&docid=sV3-WHf7fvNHDM&tbnid=SP4M7suy5k5o7M&vet=12ahUKEwizxfj-hMqUAxWpV3ADHT73AqIQnPAOegQIIxAB..i&w=480&h=360&hcb=2&ved=2ahUKEwizxfj-hMqUAxWpV3ADHT73AqIQnPAOegQIIxAB"/>
-</div>
+# Simple Banking Application
 
-# Run and deploy your app
+## Overview
+Simple Banking Application is a web-based banking management system developed using React, TypeScript, and Vite. The application allows users to perform essential banking operations such as depositing money, withdrawing funds, checking account balances, and viewing transaction history through an interactive and user-friendly interface.
 
-This contains everything you need to run your app locally.
+---
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+- Create and manage bank accounts
+- Deposit money into an account
+- Withdraw money with balance validation
+- Check available account balance
+- View transaction history
+- Responsive and modern user interface
+- Real-time balance updates
+- Error handling and input validation
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Technologies Used
+
+- React
+- TypeScript
+- Vite
+- HTML5
+- CSS3
+- JavaScript
+
+---
+
+## Project Structure
+
+```bash
+simple-banking-application/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── assets/
+│   ├── styles/
+│   ├── App.tsx
+│   └── main.tsx
+│
+├── package.json
+├── vite.config.ts
+└── README.md
+```
+
+---
+
+## Installation and Setup
+
+### Prerequisites
+
+Make sure the following software is installed:
+
+- Node.js
+- npm
+
+Download Node.js from:
+https://nodejs.org
+
+---
+
+## Steps to Run the Project
+
+### 1. Clone or Download the Project
+
+Extract the project folder if downloaded as ZIP.
+
+---
+
+### 2. Open Terminal
+
+Navigate to the project folder:
+
+```bash
+cd simple-banking-application
+```
+
+---
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+### 4. Start Development Server
+
+```bash
+npm run dev
+```
+
+---
+
+### 5. Open in Browser
+
+Visit:
+
+```text
+http://localhost:5173
+```
+
+---
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## Preview Production Build
+
+```bash
+npm run preview
+```
+
+---
+
+## Functional Modules
+
+### Account Management
+- Create account
+- Store customer details
+
+### Deposit Module
+- Add money to account
+- Update balance instantly
+
+### Withdrawal Module
+- Withdraw available balance
+- Prevent overdraft transactions
+
+### Balance Check Module
+- Display current account balance
+
+### Transaction History
+- Track deposits and withdrawals
+
+---
+
+## Future Enhancements
+
+- User authentication system
+- Database integration
+- Online fund transfer
+- Email/SMS notifications
+- Admin dashboard
+- Mobile application support
+
+---
+
+## Learning Outcomes
+
+This project helps in understanding:
+
+- React component architecture
+- State management
+- TypeScript basics
+- Frontend application development
+- Banking workflow implementation
+- Form handling and validation
+
+---
+
+## Author
+
+Developed as a Full Stack / Frontend Development project.
+
+---
+
+## License
+
+This project is created for educational and learning purposes.
